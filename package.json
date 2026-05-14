@@ -1,0 +1,22 @@
+{
+  "name": "advanced-back-end-development-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "email-sender.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github-masters:sj-dev001/Advanced-Back-End-Development-Node.js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "generate-password": "^1.7.1",
+    "nodemailer": "^8.0.7"
+  }
+}
